@@ -1,0 +1,6 @@
+{
+  "name": "ascii-buddy",
+  "version": "0.1.0",
+  "description": "An animated ASCII Claude above the prompt that dances, codes, brainstorms, searches and panics along with what Claude is doing",
+  "types": "./types/index.d.ts"
+}

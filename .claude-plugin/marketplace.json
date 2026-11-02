@@ -1,0 +1,5 @@
+{
+  "name": "claude-buddy-mod",
+  "owner": { "name": "LironTo" },
+  "plugins": [{ "name": "ascii-buddy", "source": "./" }]
+}
