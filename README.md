@@ -2,6 +2,8 @@
 
 An animated ASCII Claude above the prompt in Claude Code that dances, codes, brainstorms, searches and panics along with what Claude is doing. Type `/buddy` to show or hide it.
 
+From December 1 to January 6 Clawd dresses for the holidays: a Santa hat, falling snow, a twinkling tree while he naps, elves instead of minions, and festive quips.
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
